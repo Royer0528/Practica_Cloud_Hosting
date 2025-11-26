@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Felicidades — Hosting Listo</title>
+
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#06b6d4;
+      --muted:#94a3b8;
+      --glass: rgba(255,255,255,0.03);
+    }
+
+    html,body{height:100%;}
+
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,#071029 0%, #071a2b 60%);
+      color:#e6eef6;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+
+    .card{
+      width:100%;
+      max-width:920px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,0.04);
+      box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+      border-radius:14px;
+      padding:36px;
+      backdrop-filter: blur(6px);
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      gap:28px;
+      align-items:center;
+    }
+
+    .hero{ padding-right:8px; }
+
+    h1{
+      margin:0 0 10px 0;
+      font-size: clamp(26px, 4.6vw, 44px);
+      line-height:1.02;
+      letter-spacing:-0.02em;
+      color:#ffffff;
+      text-shadow: 0 6px 30px rgba(3,7,18,0.6);
+    }
+
+    p.lead{
+      margin:0 0 18px 0;
+      color:var(--muted);
+      font-size:16px;
+    }
+
+    .badge{
+      display:inline-block;
+      background:linear-gradient(90deg,var(--accent), #7dd3fc);
+      color:#032027;
+      padding:6px 10px;
+      border-radius:999px;
+      font-weight:600;
+      font-size:13px;
+      margin-bottom:16px;
+    }
+
+    .meta{
+      font-size:14px;
+      color:var(--muted);
+      background:var(--glass);
+      padding:12px;
+      border-radius:8px;
+    }
+
+    .preview{
+      background: linear-gradient(180deg,#061226, #071a2b);
+      border-radius:10px;
+      padding:18px;
+      color:var(--muted);
+      border:1px solid rgba(255,255,255,0.03);
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:18px;
+      background:transparent;
+      color:var(--accent);
+      border:1px solid rgba(7, 134, 150, 0.18);
+      padding:10px 14px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:600;
+    }
+
+    .right{ text-align:center; }
+
+    .logo{
+      width:84px;
+      height:84px;
+      border-radius:12px;
+      background:linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+      display:inline-grid;
+      place-items:center;
+      color:var(--accent);
+      font-weight:700;
+      font-size:20px;
+      margin-bottom:12px;
+      border:1px solid rgba(255,255,255,0.03);
+    }
+
+    small{ color:var(--muted); }
+
+    @media (max-width:880px){
+      .card{ grid-template-columns:1fr; padding:22px; }
+      .right{ order:-1; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card" role="main">
+
+    <section class="hero">
+      <div class="badge">Práctica — Cloud Hosting</div>
+      <h1>¡Felicidades!<br>Tu sitio ya está en el hosting</h1>
+      <p class="lead">
+        Has completado la práctica: el sitio está publicado en tu bucket de IBM Cloud Object Storage.
+        Ahora cualquiera con la URL pública puede verlo.
+      </p>
+
+      <div class="meta">
+        <div>
+          <strong>Qué hiciste:</strong> Creaste un servicio Cloud Object Storage, configuraste el bucket
+          como sitio estático y subiste los archivos.
+        </div>
+        <div style="margin-top:8px">
+          <strong>Siguiente paso:</strong> comparte la URL pública que te da IBM Cloud para comprobar el resultado.
+        </div>
+
+        <a class="btn" href="#"
+          onclick="alert('Abre la consola IBM Cloud → Object Storage → Bucket → Website endpoint para ver la URL'); return false;">
+          Ver instrucciones
+        </a>
+      </div>
+    </section>
+
+    <aside class="right">
+      <div class="logo">IB</div>
+
+      <div class="preview">
+        <div style="font-weight:700; margin-bottom:6px; color:#fff">Tu sitio está listo</div>
+        <div><small>Bucket:</small><br><strong>mi-pagina</strong></div>
+        <div style="margin-top:8px"><small>Región:</small><br><strong>us-south</strong></div>
+        <div style="margin-top:12px"><small>Estado:</small><br><strong>Publicado</strong></div>
+      </div>
+
+      <p style="margin-top:14px; font-size:13px; color:var(--muted)">
+        Este archivo puede usarse como <code>index.html</code> en tu bucket para comprobar el hosting.
+      </p>
+    </aside>
+
+  </main>
+</body>
+</html>
